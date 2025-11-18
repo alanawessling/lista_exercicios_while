@@ -7,10 +7,17 @@
 
     //ENTRADA
 
+    let usuario = prompt(`Informe seu usuário:`);
+    let senha = prompt(`Informe sua senha:`);
 
     //PROCESSAMENTO
 
-
+    while (usuario == senha) {
+        alert(`Erro`)
+     usuario = prompt(`Informe seu usuário:`);
+     senha = prompt(`Informe sua senha:`);
+    }
+    alert(`Informações válidas!`)
     //SAÍDA
 
 </script>

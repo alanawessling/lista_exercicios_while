@@ -12,9 +12,49 @@
 
     //ENTRADA
 
+    let n = prompt(`Informe seu nome:`);
+
+    while (n.length <= 3) {
+        alert(`Valor inválido!`)
+        n = prompt(`Informe seu nome:`);
+    }
+
+    let i = Number(prompt(`Informe sua idade:`));
+
+        while (i < 0 || i > 150) {
+        alert(`Idade Invalida!`)
+    i = Number(prompt(`Informe sua idade:`));
+    }
+
+    let s = Number(prompt(`Informe seu salário:`));
+
+        while (s <= 0) {
+        alert(`Salario Invalido!`)
+       s = Number(prompt(`Informe seu salário:`));
+    }
+
+    let sexo = prompt(`Informe seu sexo (F-feminino ou M-masculino):`).toUpperCase();
+        while (sexo != `F` && sexo != `M`) {
+        alert(`Genero Invalido!`)
+     sexo = prompt(`Informe seu sexo (F-feminino ou M-masculino):`).toUpperCase();
+    }
+
+    let e = prompt(`Informe seu estado civil: (S-solteiro(a), C-casado(a), V-viúvo(a) ou D-divorciado(a))`).toUpperCase();
+
+        while (e != `S` && e != `C` && e != `V` && e != `D`) {
+        alert(`Estado Civil Invalido!`)
+     e = prompt(`Informe seu estado civil: (S-solteiro(a), C-casado(a), V-viúvo(a) ou D-divorciado(a))`).toUpperCase();
+    }
 
     //PROCESSAMENTO
 
+
+
+
+
+
+
+    alert(`Informações válidas!`)
 
     //SAÍDA
 

@@ -7,10 +7,15 @@
 
     //ENTRADA
 
+    let n = Number(prompt(`Informe uma nota de zero a dez:`));
 
     //PROCESSAMENTO
 
-
+    while (n > 10 || n < 0) {
+        alert(`Valor inválido!`)
+        n = Number(prompt(`Informe uma nota de zero a dez:`));
+    }
+    alert(`Valor válido!`)
     //SAÍDA
 
 </script>
