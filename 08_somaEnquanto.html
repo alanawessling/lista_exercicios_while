@@ -5,11 +5,21 @@
     */
     
     //ENTRADA
-
+    let n = 1;   
+    let soma = 0;
 
     //PROCESSAMENTO
+    while (n !== 0) {
+        n = Number(prompt(`Digite um número (0 para parar):`));
 
+        while (isNaN(n)) {
+            n = Number(prompt(`Digite apenas números.\nDigite um número (0 para parar):`));
+        }
+
+        soma += n;
+    }
 
     //SAÍDA
+     alert(`A soma total é: ${soma}`);
     
 </script>

@@ -6,10 +6,16 @@
     */
 
     //ENTRADA
-
+     let s = prompt(`Digite uma senha formada por quatro números inteiros:`).trim();
 
     //PROCESSAMENTO
+        while (isNaN(s) || !Number.isInteger(s) && s.length < 4 || s.trim() == "") {
 
+        alert(`Senha Incorreta`);
+        s = prompt(`Digite uma senha formada por quatro números inteiros:`).trim();
+    }
+
+     alert("Senha Correta");
 
     //SAÍDA
 

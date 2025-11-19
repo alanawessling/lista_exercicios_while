@@ -7,12 +7,29 @@
     Saída: 54321
     */
 
-    //ENTRADA
-
+    let trocar;
+    let pegar;
+    let i = 0;
+    let invertido = [];
+    let n = prompt("Digite um número para inverter").trim();
+    while (isNaN(n)) {
+        alert("Responda apenas com números!");
+        n = prompt("Digite um número para inverter").trim();
+    }
+    n = n + "";
+    pegar = n.split("");
+    let tamanho = pegar.length;
 
     //PROCESSAMENTO
 
+    while (i < tamanho) {
+        trocar = pegar.pop();
+        invertido.push(trocar);
+        i++;
+    }
 
     //SAÍDA
+
+    alert(invertido.join(""));
 
 </script>

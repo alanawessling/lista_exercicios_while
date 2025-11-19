@@ -20,11 +20,59 @@
     */
 
     //ENTRADA
-
+    let voto;
+    let vJoao = 0;
+    let vMaria = 0;
+    let vNulo = 0;
+    let vBranco = 0;
+    let total = 0;
 
     //PROCESSAMENTO
+ do {
+        voto = Number(prompt(`As opções são: \n1. Candidato Joãozinho\n2. Candidato Mariazinha\n3. Nulo\n4. Branco`));
+
+        switch (voto) {
+            case 1:
+                vJoao++;
+                total++;
+                break;
+            case 2:
+                vMaria++;
+                total++;
+                break;
+            case 3:
+                vNulo++;
+                total++;
+                break;
+            case 4:
+                vBranco++;
+                total++;
+                break;
+            case 0:
+                break;
+            default:
+                alert(`Voto inválido! Tente novamente.`);
+        }
+
+    } while (voto !== 0);
+
+    //CALCULOS
+    let pNulo = (vNulo / total) * 100;
+    let pBranco = (vBranco / total) * 100;
+
+    let vencedor = "";
+    if (vJoao > vMaria) {
+        vencedor = "Joãozinho";
+    } else if (vMaria > vJoao) {
+        vencedor = "Mariazinha ";
+    } else {
+        vencedor = "Empate";
+    }
 
 
     //SAÍDA
+
+    alert(`Resultado final:\nJoãozinho:  ${vJoao} votos\nMariazinha: ${vMaria}  votos\nNulos: ${vNulo} votos (${ pNulo.toFixed(2)} %)\nBrancos: ${vBranco} votos (${pBranco.toFixed(2)} %)\nVencedor: ${vencedor}`);
+
 
 </script>
